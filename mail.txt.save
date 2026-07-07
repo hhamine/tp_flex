@@ -1,0 +1,6 @@
+chiffre [0-9]
+lettre [a-z]|[A-Z]
+aroo='@'
+tire =
+%%
+{lettre}*({chiffre}|{lettre

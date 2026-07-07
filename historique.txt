@@ -1,0 +1,470 @@
+    1  ls
+    2  yum update
+    3  sudo su
+    4  gcc
+    5  sudo yum install gcc
+    6  Bonjour2000
+    7  sudo yum install gcc
+    8  gcc
+    9  root
+   10  sudo su
+   11  cd Downloads/
+   12  cd scilab-2023.0.0.bin
+   13  ls
+   14  rm scilab-2023.0.0.bin
+   15  cd scilab-2023.0.0.bin\ \(1\).x86_64-pc-linux-gnu/
+   16  ls
+   17  cd scilab-2023.0.0/
+   18  ls
+   19  cat CHANGES.md 
+   20  ls
+   21  cd bin/
+   22  ls
+   23  sudo su
+   24  exit
+   25  gedit
+   26  init 0
+   27  cd Desktop/
+   28  mkdir Vi_folder
+   29  rmdir Vi_folder/
+   30  mkdir vi_folder;cd vi_folder
+   31  vi bonjour.txt
+   32  sudo dnf install vim
+   33  ls
+   34  ls -l
+   35  vim
+   36  sudo dnf install vim-X11
+   37  gvim
+   38  sudo dnf install vim-enhanced
+   39  vim bonjour.txt
+   40  cat bonjour.txt 
+   41  rm bonjour.txt 
+   42  gvim bonjour.txt
+   43  cat bonjour.txt 
+   44  cmatrix
+   45  sudo dnf makecache --refresh
+   46  sudo dnf -y install cmatrix
+   47  cmatrix
+   48  exit
+   49  reboot
+   50  init 0
+   51  cd work_station/
+   52  ls
+   53  cd upp-posix-16777/
+   54  ls
+   55  cd upp
+   56  ./install 
+   57  clear
+   58  upp
+   59  clear
+   60  ./umk
+   61  umk
+   62  ./configure
+   63  clear
+   64  make -f uMakefile
+   65  make
+   66  ls
+   67  cd ../../../
+   68  ls
+   69  cd work_station/
+   70  ls 
+   71  cd upp
+   72  vim bonjour.c
+   73  ls
+   74  make -f bonjour.c 
+   75  ls
+   76  init 0
+   77  cd Downloads/web\ prog/
+   78  vim lien_youtube.txt
+   79  ls
+   80  gedit
+   81  init 0
+   82  sudo su
+   83  reboot
+   84  ls
+   85  cd Desktop/
+   86  ls
+   87  mkdir web_folder
+   88  cd web_folder/
+   89  vim index.html
+   90  ls
+   91  cat index.html 
+   92  vim index.html 
+   93  help vim
+   94  man vim
+   95  vim
+   96  ls
+   97  nano index.html 
+   98  lynx index.html 
+   99  nano index.html 
+  100  ls
+  101  cd Desktop/
+  102  ls
+  103  cd lg/
+  104  ls
+  105  cd Download/
+  106  mv *.mp3 ../music/
+  107  mv *.pdf ../files/
+  108  mv *.jpg ../Pictu
+  109  ls ../Pictures/
+  110  ls ../DCIM/
+  111  mv *.jpg ../img/
+  112  mv *.ma4 ../music/
+  113  mv *.m4a ../music/
+  114  Pencil
+  115  pencil
+  116  pm -e pencil
+  117  rpm -e pencil
+  118  yum remove pencil
+  119  dnf
+  120  dnf remove pencil
+  121  sudo su
+  122  sudo su
+  123  color
+  124  init 0
+  125  cd Desktop/
+  126  cd C/C++
+  127  mkdir C_C++;cd C_C++
+  128  vim conteneur.cpp
+  129  nano conteneur.cpp 
+  130  g++ conteneur.cpp -o conteneur
+  131  nano conteneur.cpp 
+  132  g++ conteneur.cpp -o conteneur
+  133  nano conteneur.cpp 
+  134  g++ conteneur.cpp -o conteneur
+  135  ./conteneur
+  136  ls
+  137  nano conteneur.cpp 
+  138  g++ conteneur.cpp -o conteneur
+  139  nano conteneur.cpp 
+  140  g++ conteneur.cpp -o conteneur
+  141  nano conteneur.cpp 
+  142  init 0;
+  143  nmap
+  144  intit 0
+  145  init 0
+  146  g++ conteneur.cpp -o conteneur
+  147  ls
+  148  cd Desktop/
+  149  ls
+  150  cd C_C++/
+  151  ls
+  152  gvim fsystem.cpp
+  153  cat fsystem.cpp 
+  154  nano fsystem.cpp 
+  155  g++ fsystem.cpp -o fsystem
+  156  ./fsystem 
+  157  vim fsystem.cpp
+  158  g++ fsystem.cpp -o fsystem
+  159  ./fsystem 
+  160  vim fsystem.cpp
+  161  exit
+  162  cd Documents/
+  163  touch index.html
+  164  nano index.html 
+  165  exit 0
+  166  cd Desktop/
+  167  ls
+  168  cd C_C++/
+  169  ls
+  170  vim conteneur.cpp 
+  171  ls /run
+  172  cd /
+  173  ls
+  174  cd run 
+  175  ls
+  176  cd media/
+  177  ls
+  178  cd mhhamines/
+  179  ls
+  180  cd D04E-E793/
+  181  ls
+  182  cd /
+  183  ls
+  184  cd media/
+  185  ls
+  186  dir
+  187  la
+  188  cd ..
+  189  ls
+  190  cd home/
+  191  ls
+  192  cd ..
+  193  cd root
+  194  cd home
+  195  cd mhhamines/
+  196  ls
+  197  ping www.google.com
+  198  ip
+  199  ipconfig
+  200  ifconfig
+  201  cd Downloads/
+  202  ls -l
+  203  vlc
+  204  sudo
+  205  sudo su
+  206  vlc
+  207  vlc help
+  208  dnf install vlc
+  209  sudo su
+  210  vlc
+  211   kdevelop! -s "{261e9e16-b66d-48dd-91ab-25abc60375e5}"
+  212  init 0
+  213  cd Desktop/
+  214  cd web_folder/
+  215  vim index.html 
+  216  vi index.html 
+  217  vim index.html 
+  218  sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+  219  init 0
+  220   kdevelop! -s "{261e9e16-b66d-48dd-91ab-25abc60375e5}"
+  221  dnf remove
+  222  sudo su
+  223  sudo su
+  224  g++
+  225  g++ --version
+  226  clang
+  227  clang --version
+  228  init 0
+  229  init 0;
+  230  systemctl poweroff -i
+  231  sudo su
+  232  sudo dnf system-upgrade reboot
+  233  dnf upgrage
+  234  sudo su
+  235  shutdown now
+  236  color
+  237  clear
+  238  cd Desktop/
+  239  mkdir Django
+  240  cd Django/
+  241  git
+  242  phyton3.9
+  243  phyton
+  244  python3 --version
+  245  python
+  246  python manage.py runserver
+  247  from my app import views
+  248  python manage.py runserver
+  249  pip install Django==4.2.1
+  250  cd Desktop/
+  251  ls
+  252  cd Django/
+  253  python3.9 -m venv .env
+  254  python -m venv .env
+  255  ls -a
+  256  source .env/bin/activate
+  257  which python
+  258  pip install --upgrade pip
+  259  pip install django==3.1.6
+  260  python
+  261  source .env/bin/activate
+  262  pip freeze > requirements.txt
+  263  cat requirements.txt 
+  264  django-admin
+  265  clear
+  266  django-admin startproject Django
+  267  ls
+  268  cd Django/
+  269  ls
+  270  cd ..
+  271  cd src/
+  272  ls
+  273  python manage.py runserver
+  274  python manage.py migrate
+  275  python manage.py runserver
+  276  python3 -v
+  277  python3 --version
+  278  cd ..
+  279  ls
+  280  cd ..
+  281  ls
+  282  rmdir -r Django/
+  283  rmdir  Django/
+  284  clear
+  285  mkdir Project
+  286  cd Project/
+  287  python --version
+  288  python -m venv .env
+  289  quit
+  290  exit
+  291  pwd
+  292  exit
+  293  python manage.py runserver
+  294  ./pycharm.sh 
+  295  shutdown now
+  296  service bluetooth start
+  297  cd Desktop/pycharm-community-2023.1.1/bin/
+  298  ./pycharm.sh 
+  299  cd ~
+  300  ls
+  301  cd Desktop/
+  302  gedit exemple.txt
+  303  python
+  304  cmake
+  305  shutdown now
+  306  nano note
+  307  linux --version
+  308  system --version
+  309  version
+  310  uname
+  311  uname --version
+  312  uname -a
+  313  sudo -s
+  314  init 0
+  315  uname -a
+  316  git
+  317  git status
+  318  vlc
+  319  pwd
+  320  ls 
+  321  cd Desktop/\
+  322  cd Desktop/
+  323  ls
+  324  mkdir github;cd github
+  325  cd ..
+  326  mkdir my_work
+  327  mv github/ my_work/
+  328  cd my_work/
+  329  mkdir git
+  330  ls
+  331  git config --global --list
+  332  cd ../..
+  333  pwd
+  334  git config --global --list
+  335  cd Desktop/
+  336  cd my_work/
+  337  git
+  338  git help -a
+  339  git help config
+  340  git config --global "Hamed Hamine" mhhamines@gmail.com
+  341  git config --global user.email mhhamines@gmail.com
+  342  git config --global --list
+  343  git config --global user.name "Hamed Hamine" git config -global user.email mhhamines@gmail.com
+  344  git config --global --list
+  345  git config --global user.name "Hamed Hamine"
+  346  git config --global --list
+  347   git config --global core.editor vim
+  348  git config --global --list
+  349  git init
+  350  ls
+  351  ls -a
+  352  rmdir git
+  353  touch bjr.txt
+  354  git add bjr.txt 
+  355  cd .git/
+  356  ls
+  357  cd branches/
+  358  ls
+  359  ls -a
+  360  cd ..
+  361  ls -a
+  362  cd hooks/
+  363  ls
+  364  cd ..
+  365  ls
+  366  cd info
+  367  ls
+  368  cd ..
+  369  code .
+  370  git status
+  371  rm bjr.txt
+  372  git status
+  373  code .
+  374  exit
+  375  sudo su
+  376  cmatrix --help
+  377  cmatrix -Bo
+  378  cmatrix -B
+  379  cmatrix -C
+  380  cmatrix -l
+  381  cmatrix -C blue
+  382  cmatrix -C green
+  383  vlc
+  384  uname
+  385  uname -a
+  386  version
+  387  cat 
+  388  cat /proc/version 
+  389  neofetch
+  390  sudo su
+  391  exit
+  392  initv 0
+  393  init 0
+  394  cat /etc/redhat-release 
+  395  touch note_flex.txt
+  396  vim note_flex.txt 
+  397  ls
+  398  cd Desktop/
+  399  mdir tp_flex
+  400  mkdir tp_flex
+  401  cd tp_flex/
+  402  nano note_flex.txt 
+  403  mv note_flex.txt  exemple1.l
+  404  flex exemple1.l 
+  405  nano exemple1.l 
+  406  flex exemple1.l 
+  407  nano exemple1.l 
+  408  flex exemple1.l 
+  409  clear
+  410  gcc lex.yy.c -o exemple1
+  411  nano exemple1.l 
+  412  gcc lex.yy.c -o exemple1
+  413  flex exemple1.l
+  414  gcc lex.yy.c -o exemple1
+  415  nano exemple1.l 
+  416  clear
+  417  flex lex.yy.c 
+  418  clear
+  419  nano exemple1.l 
+  420  flex exemple1.l
+  421  gcc lex.yy.c -o exemple1
+  422  ls -a
+  423  gcc lex.yy.c -o exemple1 -ll
+  424  nano exemple1.l 
+  425  flex exemple1.l 
+  426  gcc lex.yy.c -o exemple1 -ll
+  427  clear
+  428  gcc lex.yy.c  -o exemple1 -ll
+  429  nano exemple1.l 
+  430  flex exemple1.l 
+  431  gcc lex.yy.c  -o exemple1 -ll
+  432  ls 
+  433  nano exemple1.l 
+  434  flex exemple1.l 
+  435  gcc lex.yy.c  -o exemple1 -ll
+  436  nano exemple1.l 
+  437  flex exemple1.l 
+  438  gcc lex.yy.c  -o exemple1 -ll
+  439  nano exemple1.l 
+  440  flex exemple1.l 
+  441  gcc lex.yy.c  -o exemple1 -ll
+  442  gcc lex.yy.c  -o exemple1 -lflex
+  443  gcc lex.yy.c  -o exemple1 -lf
+  444  gcc lex.yy.c  -o exemple1 -ll
+  445  man gcc
+  446  man flex
+  447  gcc lex.yy.c  -o exemple1 -ll
+  448  nano exemple1.l 
+  449  flex exemple1.l 
+  450  ls
+  451  gcc lex.yy.c -o exemple1
+  452  gcc lex.yy.c -o exemple1 -ll
+  453  flex exemple1.l 
+  454  gcc lex.yy.c -o exemple1 -ll
+  455  nano exemple1.l 
+  456  flex exemple1.l 
+  457  gcc lex.yy.c -o exemple1 -ll
+  458  nano exemple1.l 
+  459  flex exemple1.l 
+  460  gcc lex.yy.c -o exemple1 -ll
+  461  nano exemple1.l 
+  462  flex exemple1.l 
+  463  ls
+  464  gcc lex.yy.c -o exemple1 -llibrary
+  465  cat /usr/bin/ld
+  466  cat /usr/bin/l
+  467  cd  /usr/bin/
+  468  ls
+  469  {letre}{lettre}*({chiffre}*{lettre}{lettre}*){'@'}({lettre}{lettre}*{'.'}({lettre}+)
+  470  history > historique.txt
